@@ -1,0 +1,21 @@
+{
+  "name": "envguard-audit",
+  "version": "1.0.0",
+  "description": "Lightweight static security auditor for detecting exposed secrets, API tokens, and insecure file permissions in Node.js projects.",
+  "main": "index.js",
+  "bin": {
+    "envguard": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "audit": "node index.js ."
+  },
+  "keywords": [
+    "security",
+    "secret-scanner",
+    "static-analysis",
+    "devsecops",
+    "audit"
+  ],
+  "license": "MIT"
+}
